@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: portfolio-rebalancing-advisor-mcp-server
+message: "An MCP server for portfolio rebalancing with an after-tax strategy benchmark."
+authors:
+  - family-names: "Keshetti"
+    given-names: "Nikhil"
+date-released: "2025-03-17"
+version: "0.5.0"
+license: "MIT"
+url: "https://github.com/Keshetti-Nikhil/portfolio-rebalancing-advisor-mcp-server"

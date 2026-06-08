@@ -1,0 +1,27 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.5, pytest-9.0.3, pluggy-1.6.0 -- /Users/nikhilkeshetti/Projects/ai-portfolio/projects/portfolio-rebalancing-advisor-mcp-server/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/nikhilkeshetti/Projects/ai-portfolio/projects/portfolio-rebalancing-advisor-mcp-server
+configfile: pyproject.toml
+testpaths: tests
+plugins: cov-7.1.0
+collecting ... collected 16 items
+
+tests/test_market.py::test_deterministic[4] PASSED                       [  6%]
+tests/test_market.py::test_deterministic[22] PASSED                      [ 12%]
+tests/test_market.py::test_shapes_and_target PASSED                      [ 18%]
+tests/test_market.py::test_drift_spread PASSED                           [ 25%]
+tests/test_mcp.py::test_initialize PASSED                                [ 31%]
+tests/test_mcp.py::test_tools_list_has_five_tools PASSED                 [ 37%]
+tests/test_mcp.py::test_propose_rebalance_call PASSED                    [ 43%]
+tests/test_mcp.py::test_unknown_tool_errors PASSED                       [ 50%]
+tests/test_mcp.py::test_unknown_method_errors PASSED                     [ 56%]
+tests/test_portfolio.py::test_no_rebalance_never_trades PASSED           [ 62%]
+tests/test_portfolio.py::test_threshold_holds_inside_band PASSED         [ 68%]
+tests/test_portfolio.py::test_tax_aware_rebalances_to_band_edge_not_target PASSED [ 75%]
+tests/test_portfolio.py::test_simulate_returns_metrics PASSED            [ 81%]
+tests/test_runner.py::test_end_to_end_smoke PASSED                       [ 87%]
+tests/test_runner.py::test_calendar_minimises_tracking_error PASSED      [ 93%]
+tests/test_runner.py::test_no_rebalance_has_highest_concentration PASSED [100%]
+
+============================== 16 passed in 3.35s ==============================
